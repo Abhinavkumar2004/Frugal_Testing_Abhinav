@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, shrink-to-fit=no"
+    />
+    <title>Frugal Registration Form</title>
+    <link
+      rel="preconnect"
+      href="https://fonts.googleapis.com"
+    />
+    <link
+      rel="preconnect"
+      href="https://fonts.gstatic.com"
+      crossorigin
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <section class="hero-copy">
+        <p class="eyebrow">Frugal Testing · Software Engineer Assignment</p>
+        <h1>Human-centered registration experience</h1>
+        <p class="lede">
+          Complete the form with accurate details. All required inputs include
+          inline help, validation, and clear success or error messaging.
+        </p>
+      </section>
+
+      <section class="form-card" aria-labelledby="formTitle">
+        <div
+          id="aggregatedErrors"
+          class="aggregated-errors"
+          role="alert"
+          aria-live="assertive"
+          tabindex="-1"
+          hidden
+        ></div>
+
+        <form id="registrationForm" novalidate>
+          <header class="form-headline">
+            <div>
+              <p class="eyebrow">Step 1 · Personal details</p>
+              <h2 id="formTitle">Registration Form</h2>
+            </div>
+            <p class="required-note">
+              <span aria-hidden="true">*</span> Required fields
+            </p>
+          </header>
+
+          <div class="field-grid">
+            <div class="form-control required" data-field="firstName">
+              <label for="firstName">First Name *</label>
+              <input
+                type="text"
+                id="firstName"
+                name="firstName"
+                placeholder="e.g., Aarav"
+                autocomplete="given-name"
+                required
+                aria-describedby="firstNameError"
+              />
+              <p id="firstNameError" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-control required" data-field="lastName">
+              <label for="lastName">Last Name *</label>
+              <input
+                type="text"
+                id="lastName"
+                name="lastName"
+                placeholder="e.g., Shah"
+                autocomplete="family-name"
+                required
+                aria-describedby="lastNameError"
+              />
+              <p id="lastNameError" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-control required wide" data-field="email">
+              <label for="email">Email *</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="name@domain.com"
+                autocomplete="email"
+                required
+                aria-describedby="emailHelp emailError"
+              />
+              <p id="emailHelp" class="microcopy">
+                Personal or work emails only. Disposable domains are blocked.
+              </p>
+              <p id="emailError" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-control required" data-field="phone">
+              <label for="phone">Phone Number *</label>
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                placeholder="+91 98765 43210"
+                autocomplete="tel"
+                required
+                aria-describedby="phoneHelp phoneError"
+              />
+              <p id="phoneHelp" class="microcopy">
+                Include country code (e.g., +91) once a country is selected.
+              </p>
+              <p id="phoneError" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-control" data-field="age">
+              <label for="age">Age</label>
+              <input
+                type="number"
+                id="age"
+                name="age"
+                min="0"
+                max="120"
+                inputmode="numeric"
+                placeholder="Optional"
+              />
+            </div>
+
+            <fieldset class="form-control required gender-field" data-field="gender">
+              <legend>Gender *</legend>
+              <div class="option-list">
+                <label class="option">
+                  <input
+                    type="radio"
+                    name="gender"
+                    value="male"
+                    aria-describedby="genderError"
+                  />
+                  Male
+                </label>
+                <label class="option">
+                  <input type="radio" name="gender" value="female" />
+                  Female
+                </label>
+                <label class="option">
+                  <input type="radio" name="gender" value="other" />
+                  Other
+                </label>
+              </div>
+              <p id="genderError" class="error-message" aria-live="polite"></p>
+            </fieldset>
+
+            <div class="form-control wide" data-field="address">
+              <label for="address">Address</label>
+              <textarea
+                id="address"
+                name="address"
+                rows="3"
+                placeholder="Apartment, street, city"
+              ></textarea>
+            </div>
+          </div>
+
+          <div class="field-grid">
+            <div class="form-control required" data-field="country">
+              <label for="country">Country *</label>
+              <select
+                id="country"
+                name="country"
+                required
+                aria-describedby="countryError"
+              >
+                <option value="">Select country</option>
+              </select>
+              <p id="countryError" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-control required" data-field="state">
+              <label for="state">State *</label>
+              <select
+                id="state"
+                name="state"
+                required
+                aria-describedby="stateError"
+              >
+                <option value="">Select state</option>
+              </select>
+              <p id="stateError" class="error-message" aria-live="polite"></p>
+            </div>
+
+            <div class="form-control required" data-field="city">
+              <label for="city">City *</label>
+              <select
+                id="city"
+                name="city"
+                required
+                aria-describedby="cityError"
+              >
+                <option value="">Select city</option>
+              </select>
+              <p id="cityError" class="error-message" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="form-control required wide" data-field="password">
+            <label for="password">Password *</label>
+            <input
+              type="password"
+              id="password"
+              name="password"
+              autocomplete="new-password"
+              placeholder="Create a password"
+              required
+              aria-describedby="passwordHelp passwordStrength passwordError"
+            />
+            <p id="passwordHelp" class="microcopy">
+              Minimum 8 chars with uppercase, lowercase, number, and special symbol.
+            </p>
+            <div class="strength-meter" role="status" aria-live="polite">
+              <div class="strength-bar" data-index="0"></div>
+              <div class="strength-bar" data-index="1"></div>
+              <div class="strength-bar" data-index="2"></div>
+              <span id="passwordStrength" class="strength-label">Strength: —</span>
+            </div>
+            <p id="passwordError" class="error-message" aria-live="polite"></p>
+          </div>
+
+          <div class="form-control required wide" data-field="confirmPassword">
+            <label for="confirmPassword">Confirm Password *</label>
+            <input
+              type="password"
+              id="confirmPassword"
+              name="confirmPassword"
+              autocomplete="new-password"
+              placeholder="Re-enter your password"
+              required
+              aria-describedby="confirmPasswordError"
+            />
+            <p
+              id="confirmPasswordError"
+              class="error-message"
+              aria-live="polite"
+            ></p>
+          </div>
+
+          <label class="terms" data-field="terms">
+            <input
+              type="checkbox"
+              name="terms"
+              id="terms"
+              required
+              aria-describedby="termsError"
+            />
+            <span>
+              I agree to the Terms & Conditions and confirm all data is accurate.
+            </span>
+          </label>
+          <p id="termsError" class="error-message" aria-live="polite"></p>
+
+          <div class="form-actions">
+            <button type="reset" class="btn ghost" id="resetButton">
+              Reset
+            </button>
+            <button type="submit" class="btn primary" id="submitButton" disabled>
+              Submit
+            </button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <div
+      class="modal hidden"
+      id="successModal"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="successTitle"
+    >
+      <div class="modal-content">
+        <header>
+          <p class="eyebrow">Submission status</p>
+          <h3 id="successTitle">Registration Successful!</h3>
+        </header>
+        <p>Your profile has been submitted successfully.</p>
+        <button class="btn primary" id="closeModalButton">Close</button>
+      </div>
+    </div>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
+

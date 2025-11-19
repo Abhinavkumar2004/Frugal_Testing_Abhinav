@@ -1,0 +1,16 @@
+[2025-11-19 10:51:52 UTC] Page loaded: file:///C:/Users/abhin/OneDrive/Desktop/Frugal%20Testing%20project/index.html
+[2025-11-19 10:51:54 UTC] Screenshot stored: initial-state.png
+[2025-11-19 10:51:54 UTC] Flow A: Negative scenario started.
+[2025-11-19 10:51:56 UTC] Submit request triggered via requestSubmit().
+[2025-11-19 10:51:57 UTC] Screenshot stored: error-state.png
+[2025-11-19 10:51:57 UTC] Flow A: Negative scenario completed.
+[2025-11-19 10:51:58 UTC] Flow B: Positive scenario started.
+[2025-11-19 10:52:00 UTC] Submit request triggered via requestSubmit().
+[2025-11-19 10:52:02 UTC] Screenshot stored: success-state.png
+[2025-11-19 10:52:03 UTC] Flow B: Positive scenario completed.
+[2025-11-19 10:52:03 UTC] Flow C: Form logic validation started.
+[2025-11-19 10:52:09 UTC] Screenshot stored: dropdown_logic.png
+[2025-11-19 10:52:11 UTC] Screenshot stored: password_strength.png
+[2025-11-19 10:52:11 UTC] Flow C: Form logic validation completed.
+[2025-11-19 10:52:44 UTC] Automation video exported to automation_video.mp4.
+[2025-11-19 10:52:44 UTC] Automation run finished successfully.
